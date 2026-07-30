@@ -1,0 +1,23 @@
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+from app.api.auth import router as auth_router
+from app.database.session import engine
+from app.database.base import Base
+
+Base.metadata.create_all(bind=engine)
+
+app = FastAPI()
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+@app.get("/api/dashboard")
+def dashboard():
+    return {"message": "Welcome to your dashboard"}
+
+app.include_router(auth_router, prefix="/api/auth", tags=["auth"])
