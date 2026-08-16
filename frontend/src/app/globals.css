@@ -1,41 +1,55 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --font-sans: var(--font-nunito);
+  --font-mono: var(--font-geist-mono);
 
-  --primary: #2563eb;
-  --primary-hover: #1d4ed8;
+  --background: #fefaf5;
+  --foreground: #1f2937;
+
+  --primary: #0d7c64;
+  --primary-hover: #0a6552;
   --primary-foreground: #ffffff;
 
-  --secondary: #64748b;
-  --secondary-hover: #475569;
-  --secondary-foreground: #ffffff;
+  --secondary: #3b82f6;
+  --secondary-hover: #2563eb;
 
-  --surface: #f8fafc;
-  --surface-foreground: #0f172a;
+  --surface: #ffffff;
+  --surface-foreground: #1f2937;
+  --surface-secondary: #f0fdfa;
+  --surface-tertiary: #ecfdf5;
 
-  --text-primary: #0f172a;
-  --text-secondary: #475569;
-  --text-muted: #64748b;
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --text-muted: #9ca3af;
 
-  --border: #e2e8f0;
-  --border-strong: #cbd5e1;
+  --border: #e5e7eb;
+  --border-strong: #d1d5db;
 
-  --success: #22c55e;
-  --success-hover: #16a34a;
+  --success: #10b981;
+  --success-hover: #059669;
 
-  --warning: #eab308;
-  --warning-hover: #ca8a04;
+  --warning: #f59e0b;
+  --warning-hover: #d97706;
 
   --error: #ef4444;
   --error-hover: #dc2626;
 
-  --border-radius: 8px;
-  --border-radius-sm: 4px;
-  --border-radius-md: 8px;
-  --border-radius-lg: 12px;
-  --border-radius-xl: 16px;
+  --accent-green: #10b981;
+  --accent-blue: #3b82f6;
+  --accent-coral: #f97316;
+  --accent-lavender: #8b5cf6;
+  --accent-yellow: #f59e0b;
+  --accent-soft-green: #6ee7b7;
+  --accent-soft-blue: #93c5fd;
+  --accent-soft-coral: #fdba74;
+  --accent-soft-lavender: #c4b5fd;
+
+  --border-radius: 12px;
+  --border-radius-sm: 8px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 16px;
+  --border-radius-xl: 24px;
   --border-radius-full: 9999px;
 
   --space-0: 0px;
@@ -57,27 +71,62 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-hover: var(--secondary-hover);
+  --color-surface: var(--surface);
+  --color-surface-foreground: var(--surface-foreground);
+  --color-surface-secondary: var(--surface-secondary);
+  --color-surface-tertiary: var(--surface-tertiary);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+  --color-accent-green: var(--accent-green);
+  --color-accent-blue: var(--accent-blue);
+  --color-accent-coral: var(--accent-coral);
+  --color-accent-lavender: var(--accent-lavender);
+  --color-accent-yellow: var(--accent-yellow);
+  --color-accent-soft-green: var(--accent-soft-green);
+  --color-accent-soft-blue: var(--accent-soft-blue);
+  --color-accent-soft-coral: var(--accent-soft-coral);
+  --color-accent-soft-lavender: var(--accent-soft-lavender);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --border-radius: var(--border-radius);
+  --border-radius-sm: var(--border-radius-sm);
+  --border-radius-md: var(--border-radius-md);
+  --border-radius-lg: var(--border-radius-lg);
+  --border-radius-xl: var(--border-radius-xl);
+  --border-radius-full: var(--border-radius-full);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #0f1717;
+    --foreground: #e2e8f0;
 
-    --primary: #60a5fa;
-    --primary-hover: #3b82f6;
+    --primary: #14b8a3;
+    --primary-hover: #0d9488;
+    --primary-foreground: #0f1717;
 
-    --secondary: #94a3b8;
-    --secondary-hover: #64748b;
+    --secondary: #60a5fa;
+    --secondary-hover: #3b82f6;
 
     --surface: #1e293b;
     --surface-foreground: #f1f5f9;
+    --surface-secondary: #0f1e1e;
+    --surface-tertiary: #112d2b;
 
     --text-primary: #f1f5f9;
-    --text-secondary: #cbd5e1;
-    --text-muted: #94a3b8;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
 
     --border: #334155;
     --border-strong: #475569;
@@ -86,15 +135,155 @@
     --success-hover: #22c55e;
 
     --warning: #facc15;
-    --warning-hover: #eab308;
+    --warning-hover: #f59e0b;
 
     --error: #f87171;
     --error-hover: #ef4444;
+
+    --accent-green: #34d399;
+    --accent-blue: #60a5fa;
+    --accent-coral: #fb923c;
+    --accent-lavender: #a78bfa;
+    --accent-yellow: #facc15;
+    --accent-soft-green: #6ee7b7;
+    --accent-soft-blue: #93c5fd;
+    --accent-soft-coral: #fdba74;
+    --accent-soft-lavender: #c4b5fd;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:translate-y-[-1px] hover:shadow-md focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2;
+  }
+
+  .card {
+    @apply rounded-xl bg-surface p-6 shadow-sm border border-border transition-all duration-200;
+  }
+
+  .input-field {
+    @apply block w-full rounded-lg border border-border bg-white px-4 py-2.5 text-sm text-text-primary placeholder:text-text-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 dark:bg-surface dark:border-zinc-700 dark:text-zinc-100 dark:placeholder:text-zinc-500;
+  }
+}
+
+/* Entrance animation: soft fade + slight upward movement */
+@keyframes dashboard-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dashboard-enter {
+  animation: dashboard-enter 0.4s ease-out forwards;
+}
+
+/* Staggered children: each child appears 80ms after the previous */
+.dashboard-enter-delay-1 { animation-delay: 0.08s; }
+.dashboard-enter-delay-2 { animation-delay: 0.16s; }
+.dashboard-enter-delay-3 { animation-delay: 0.24s; }
+.dashboard-enter-delay-4 { animation-delay: 0.32s; }
+.dashboard-enter-delay-5 { animation-delay: 0.40s; }
+.dashboard-enter-delay-6 { animation-delay: 0.48s; }
+.dashboard-enter-delay-7 { animation-delay: 0.56s; }
+.dashboard-enter-delay-8 { animation-delay: 0.64s; }
+.dashboard-enter-delay-9 { animation-delay: 0.72s; }
+
+/* Gentle floating animation for mascot */
+@keyframes float-subtle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+.mascot-float {
+  animation: float-subtle 4s ease-in-out infinite;
+}
+
+/* Staggered item entrance for example cards */
+@keyframes item-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.example-enter {
+  animation: item-fade-in 0.35s ease-out forwards;
+}
+
+.example-enter-delay-1 { animation-delay: 0.05s; }
+.example-enter-delay-2 { animation-delay: 0.10s; }
+.example-enter-delay-3 { animation-delay: 0.15s; }
+
+/* Quiz result reveal: subtle scale + fade */
+@keyframes quiz-result-appear {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.quiz-result-enter {
+  animation: quiz-result-appear 0.3s ease-out forwards;
+}
+
+/* Quiz explanation reveal: fade + slide up */
+@keyframes quiz-explanation-appear {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.quiz-explanation-enter {
+  animation: quiz-explanation-appear 0.3s ease-out 0.1s forwards;
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-enter,
+  .dashboard-enter-delay-1,
+  .dashboard-enter-delay-2,
+  .dashboard-enter-delay-3,
+  .dashboard-enter-delay-4,
+  .dashboard-enter-delay-5,
+  .dashboard-enter-delay-6,
+  .dashboard-enter-delay-7,
+  .dashboard-enter-delay-8,
+  .dashboard-enter-delay-9,
+  .mascot-float,
+  .example-enter,
+  .example-enter-delay-1,
+  .example-enter-delay-2,
+  .example-enter-delay-3,
+  .quiz-result-enter,
+  .quiz-explanation-enter {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
 }
