@@ -2,40 +2,19 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen bg-background text-text-primary">
       <section className="py-20 px-4 text-center">
-        <div className="max-w-3xl mx-auto">
-          <div className="mb-6 flex justify-center">
-            <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-primary/10 text-primary">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                className="h-8 w-8"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth={2}
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M12 14l9-5-9-5-9 5 9 5z"
-                />
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M12 14l9-5-9-5-9 5 9 5z"
-                />
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M12 14v10a2 2 0 002 2h6l-2-4h-2a2 2 0 010-4h2a2 2 0 000-4h-2a2 2 0 01-2-2V9a2 2 0 012-2h2a2 2 0 012 2v1"
-                />
-              </svg>
+          <div className="max-w-3xl mx-auto">
+            <div className="mb-6 flex justify-center">
+              <img
+                src="/images/h-logo.png"
+                alt="HabitechAI"
+                className="h-14 w-14 rounded-xl object-contain"
+              />
             </div>
-          </div>
           <h1 className="text-4xl md:text-5xl font-bold text-text-primary dark:text-zinc-50 mb-6">
             Your Personalized Learning Journey Starts Here
           </h1>
           <p className="text-lg text-text-secondary dark:text-zinc-400 mb-10 max-w-2xl mx-auto">
-            Welcome to AI Learning Companion – where complex concepts become simple
+            Welcome to HabitechAI – where complex concepts become simple
             through friendly, personalized guidance designed just for you.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -187,7 +166,7 @@ export default function Home() {
             Ready to Start Learning?
           </h2>
           <p className="text-lg text-text-secondary dark:text-zinc-400 mb-8 max-w-2xl mx-auto">
-            Sign in to continue your personalized learning journey.
+            Sign in to continue your personalized HabitechAI learning journey.
           </p>
           <a
             href="/login"

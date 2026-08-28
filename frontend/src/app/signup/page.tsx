@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { HabitechAIBrand } from "@/components/HabitechAIBrand";
 
 export default function Signup() {
   const router = useRouter();
@@ -101,34 +102,14 @@ export default function Signup() {
     <div className="flex min-h-screen items-center justify-center bg-background px-4 py-12">
       <div className="w-full max-w-md">
         <div className="rounded-2xl bg-surface p-8 shadow-lg border border-border">
-          <div className="mb-6 flex justify-center">
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10 text-primary">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                className="h-7 w-7"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth={2}
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M18 9v6m-6-6v6m-6-6v6m12-8a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2v1"
-                />
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M12 6v6l3 3"
-                />
-              </svg>
-            </div>
+          <div className="mb-4 flex justify-center">
+            <HabitechAIBrand className="h-18 w-auto max-w-[440px] object-contain" />
           </div>
-          <h2 className="text-2xl font-bold text-center text-text-primary dark:text-zinc-100">
+          <h2 className="mt-2 text-2xl font-bold text-center text-text-primary dark:text-zinc-100">
             Create Account
           </h2>
           <p className="mt-2 text-center text-sm text-text-secondary dark:text-zinc-300">
-            Join AI Learning Companion to start your learning journey.
+            Join HabitechAI to start your learning journey.
           </p>
 
           {successMessage && (

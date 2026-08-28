@@ -134,6 +134,13 @@ export default function Dashboard() {
         >
           <div className="flex flex-col items-center gap-8 lg:flex-row lg:justify-between">
             <div className="min-w-0 flex-1">
+              <div className="mb-3 flex justify-center lg:justify-start">
+                <img
+                  src="/images/h-logo.png"
+                  alt="HabitechAI"
+                  className="h-14 w-14 rounded-xl object-contain"
+                />
+              </div>
               <h1 className="text-4xl font-bold text-text-primary dark:text-zinc-100 mb-3">
                 {isNewUser ? "Start Your Learning Journey!" : "Welcome back!"}
               </h1>

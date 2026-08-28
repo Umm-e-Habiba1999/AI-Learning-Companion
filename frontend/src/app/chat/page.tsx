@@ -319,10 +319,10 @@ export default function Chat() {
     "sm:relative sm:translate-x-0 " +
     (sidebarOpen ? "translate-x-0" : "-translate-x-full sm:translate-x-0");
 
-  return (
-    <div className="flex flex-col min-h-screen bg-background text-text-primary">
-      <div className="max-w-7xl mx-auto px-4 py-6 w-full">
-        <div className="flex gap-2 h-[calc(100vh-6rem)]">
+return (
+    <div className="flex flex-col h-full min-h-0 w-full bg-background text-text-primary">
+      <div className="flex-1 min-h-0 flex flex-col max-w-7xl mx-auto w-full px-4">
+        <div className="flex flex-1 w-full gap-2">
           {sidebarOpen && (
             <div
               className="fixed inset-0 z-30 bg-black/30 sm:hidden"
@@ -354,7 +354,7 @@ export default function Chat() {
               </button>
             </div>
 
-            <div className="flex-1 overflow-y-auto py-2">
+            <div className="flex-1 min-h-0 overflow-y-auto py-2">
               {conversationsLoading ? (
                 <div className="p-4 text-center">
                   <LoadingSpinner size="h-4 w-4" />
@@ -416,7 +416,7 @@ export default function Chat() {
             </div>
           </div>
 
-          <div className="flex-1 flex flex-col">
+          <div className="flex-1 flex flex-col min-h-0 py-4">
             <div className="mb-4">
               <div className="flex items-center gap-3">
                 <button
@@ -478,7 +478,7 @@ export default function Chat() {
 
             <div
               ref={messagesEndRef}
-              className="rounded-2xl bg-surface p-6 mb-4 shadow-sm border border-border flex-1 overflow-y-auto scroll-smooth"
+              className="rounded-2xl bg-surface p-6 mb-4 shadow-sm border border-border flex-1 min-h-0 overflow-y-auto scroll-smooth"
             >
               {messages.length === 0 ? (
                 <div className="h-full flex flex-col items-center justify-center text-center py-12">
@@ -512,7 +512,7 @@ export default function Chat() {
                   </p>
                 </div>
               ) : (
-                <div className="space-y-4">
+                <div className="space-y-5">
                   {messages.map((msg, index) => (
                     <div
                       key={index}
@@ -520,16 +520,16 @@ export default function Chat() {
                     >
                       {msg.role === "ai" ? (
                         <div className="max-w-[80%]">
-                          <div className="rounded-2xl rounded-bl-md bg-surface-secondary p-4 text-base text-text-primary">
-                            <div className="prose prose-sm max-w-none dark:prose-invert">
+                          <div className="rounded-2xl rounded-bl-md bg-surface-secondary p-5 text-base text-text-primary">
+                            <div className="prose-sm max-w-none dark:prose-invert">
                               <MarkdownRenderer content={msg.content} />
                             </div>
                           </div>
                         </div>
                       ) : (
                         <div className="max-w-[80%]">
-                          <div className="rounded-2xl rounded-br-md bg-primary text-white p-4 text-sm">
-                            <p>{msg.content}</p>
+                          <div className="rounded-2xl rounded-br-md bg-primary text-white p-5 text-sm">
+                            <p className="leading-relaxed">{msg.content}</p>
                           </div>
                         </div>
                       )}
@@ -541,7 +541,7 @@ export default function Chat() {
               {isLoading && (
                 <div className="flex">
                   <div className="max-w-[80%]">
-                    <div className="rounded-2xl rounded-bl-md bg-surface-secondary p-4 flex items-center gap-3 text-base text-text-secondary">
+                    <div className="rounded-2xl rounded-bl-md bg-surface-secondary p-5 flex items-center gap-3 text-base text-text-secondary">
                       <div className="flex-shrink-0">
                         <LoadingSpinner size="h-4 w-4" />
                       </div>
@@ -560,12 +560,12 @@ export default function Chat() {
                 onKeyDown={handleKeyDown}
                 disabled={isLoading}
                 rows={1}
-                className="flex-1 rounded-lg border border-border bg-surface px-4 py-2.5 text-sm text-text-primary placeholder:text-text-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 dark:bg-zinc-900 dark:border-zinc-700 dark:text-zinc-100 dark:placeholder:text-zinc-500 resize-none min-h-[44px] max-h-32"
+                className="flex-1 rounded-lg border border-border bg-surface px-4 py-3 text-base text-text-primary placeholder:text-text-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 dark:bg-zinc-900 dark:border-zinc-700 dark:text-zinc-100 dark:placeholder:text-zinc-500 resize-none min-h-[48px] max-h-32"
               />
               <button
                 onClick={handleSendMessage}
                 disabled={isLoading}
-                className="inline-flex items-center justify-center rounded-lg bg-primary px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:translate-y-[-1px] hover:shadow-md focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0 disabled:hover:shadow-sm"
+                className="inline-flex h-12 items-center justify-center rounded-lg bg-primary px-5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:translate-y-[-1px] hover:shadow-md focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0 disabled:hover:shadow-sm"
               >
                 {isLoading ? (
                   <LoadingSpinner size="h-4 w-4" />

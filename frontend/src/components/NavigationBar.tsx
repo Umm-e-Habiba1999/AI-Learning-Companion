@@ -64,38 +64,15 @@ export function NavigationBar() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary-foreground/10">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                className="h-5 w-5 text-primary-foreground"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth={2}
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M12 14l9-5-9-5-9 5 9 5z"
-                />
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M12 14l9-5-9-5-9 5 9 5z"
-                />
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M12 14v10a2 2 0 002 2h6l-2-4h-2a2 2 0 010-4h2a2 2 0 000-4h-2a2 2 0 01-2-2V9a2 2 0 012-2h2a2 2 0 012 2v1"
-                />
-              </svg>
-            </div>
-            <h1
+            <img
+              src="/images/h-logo.png"
+              alt="HabitechAI"
+              className="h-10 w-auto cursor-pointer object-contain"
               onClick={() => router.push("/dashboard")}
-              className="cursor-pointer text-xl font-bold text-white"
-            >
-              AI Learning Companion
-            </h1>
+            />
+            <span className="text-2xl font-extrabold tracking-tight text-[#1d4ed8]">
+              HabitechAI
+            </span>
           </div>
 
           {hasToken && (
@@ -106,7 +83,7 @@ export function NavigationBar() {
                     key={link.path}
                     onClick={() => router.push(link.path)}
                     className={
-                      "rounded-lg px-4 py-2 text-sm font-semibold transition-all duration-200 " +
+                      "rounded-lg px-4 py-2 text-base font-semibold transition-all duration-200 " +
                       (isActive(link.path)
                         ? "bg-white/20 text-white"
                         : "text-white/90 hover:bg-white/10 hover:text-white")
@@ -216,7 +193,7 @@ export function NavigationBar() {
                     setMobileMenuOpen(false);
                   }}
                   className={
-                    "rounded-lg px-4 py-2.5 text-sm font-semibold text-left " +
+                    "rounded-lg px-4 py-2.5 text-base font-semibold text-left " +
                     (isActive(link.path)
                       ? "bg-white/20 text-white"
                       : "text-white/90 hover:bg-white/10 hover:text-white")
@@ -227,7 +204,7 @@ export function NavigationBar() {
               ))}
               <button
                 onClick={handleLogout}
-                className="rounded-lg px-4 py-2.5 text-sm font-semibold text-left text-white/90 hover:bg-white/10 hover:text-white"
+                className="rounded-lg px-4 py-2.5 text-base font-semibold text-left text-white/90 hover:bg-white/10 hover:text-white"
               >
                 Logout
               </button>

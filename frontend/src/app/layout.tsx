@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AI Learning Companion",
+  title: "HabitechAI",
   description: "Helping beginners understand concepts instead of memorizing",
 };
 
