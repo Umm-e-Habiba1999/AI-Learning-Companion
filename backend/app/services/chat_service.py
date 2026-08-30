@@ -32,7 +32,7 @@ async def get_ai_response(
     messages.append({"role": "user", "content": message})
 
     payload = {
-        "model": settings.OPENROUTER_MODEL,
+        "model": settings.OPENROUTER_CHAT_MODEL,
         "messages": messages,
     }
 
